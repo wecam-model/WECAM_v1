@@ -1,0 +1,121 @@
+[
+  {
+    "industry": "WU_2_1",
+    "industry_name": "Food",
+    "feedwater_share": 0.0945,
+    "direct_steam_share": 0.5289,
+    "cooling_water_share": null
+  },
+  {
+    "industry": "WU_2_2",
+    "industry_name": "Beverage and Tobacco Products",
+    "feedwater_share": 0.0348,
+    "direct_steam_share": 0.8868,
+    "cooling_water_share": null
+  },
+  {
+    "industry": "WU_2_3",
+    "industry_name": "Textile Mills",
+    "feedwater_share": 0.1268,
+    "direct_steam_share": 0.1201,
+    "cooling_water_share": null
+  },
+  {
+    "industry": "WU_2_4",
+    "industry_name": "Textile Product Mills",
+    "feedwater_share": 0.0447,
+    "direct_steam_share": 0.2832,
+    "cooling_water_share": null
+  },
+  {
+    "industry": "WU_2_5",
+    "industry_name": "Wood Products and Furniture",
+    "feedwater_share": 0.2855,
+    "direct_steam_share": 0.0,
+    "cooling_water_share": null
+  },
+  {
+    "industry": "WU_2_6",
+    "industry_name": "Paper, Printing and Sports",
+    "feedwater_share": 0.051800000000000006,
+    "direct_steam_share": 0.336,
+    "cooling_water_share": null
+  },
+  {
+    "industry": "WU_2_7",
+    "industry_name": "Petroleum and Coal Products",
+    "feedwater_share": 0.06400000000000002,
+    "direct_steam_share": 0.3659,
+    "cooling_water_share": null
+  },
+  {
+    "industry": "WU_2_8",
+    "industry_name": "Chemicals",
+    "feedwater_share": 0.0712,
+    "direct_steam_share": 0.2551,
+    "cooling_water_share": 0.407
+  },
+  {
+    "industry": "WU_2_9",
+    "industry_name": "Plastics and Rubber Products",
+    "feedwater_share": 0.10879999999999998,
+    "direct_steam_share": 0.0,
+    "cooling_water_share": null
+  },
+  {
+    "industry": "WU_2_10",
+    "industry_name": "Nonmetallic Mineral Products",
+    "feedwater_share": 0.0079,
+    "direct_steam_share": 0.0,
+    "cooling_water_share": null
+  },
+  {
+    "industry": "WU_2_11",
+    "industry_name": "Primary Metals",
+    "feedwater_share": 0.08700000000000001,
+    "direct_steam_share": 0.0808,
+    "cooling_water_share": 0.742
+  },
+  {
+    "industry": "WU_2_12",
+    "industry_name": "Fabricated Metal Products",
+    "feedwater_share": 0.0578,
+    "direct_steam_share": 0.0,
+    "cooling_water_share": null
+  },
+  {
+    "industry": "WU_2_13",
+    "industry_name": "Machinery",
+    "feedwater_share": 0.072,
+    "direct_steam_share": 0.0,
+    "cooling_water_share": null
+  },
+  {
+    "industry": "WU_2_14",
+    "industry_name": "Computer and Electronic Products",
+    "feedwater_share": 0.126,
+    "direct_steam_share": 0.0,
+    "cooling_water_share": null
+  },
+  {
+    "industry": "WU_2_15",
+    "industry_name": "Electrical Equipment",
+    "feedwater_share": 0.1302,
+    "direct_steam_share": 0.0,
+    "cooling_water_share": null
+  },
+  {
+    "industry": "WU_2_16",
+    "industry_name": "Transportation Equipment",
+    "feedwater_share": 0.0698,
+    "direct_steam_share": 0.0,
+    "cooling_water_share": 0.365
+  },
+  {
+    "industry": "WU_2_17",
+    "industry_name": "Miscellaneous",
+    "feedwater_share": 0.0911,
+    "direct_steam_share": 0.0,
+    "cooling_water_share": null
+  }
+]

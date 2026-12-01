@@ -1,0 +1,31 @@
+analysis: historical
+include_attribution: true
+model:
+  name: WECAM_v1
+  version: 1.0.0
+domain:
+  region_set: china_31_provinces
+  start_year: 2002
+  end_year: 2023
+run:
+  workers: 1
+  run_id: auto
+monte_carlo:
+  iterations: 10000
+  seed: 42
+  chunk_size: 250
+data:
+  dataset_id: WECAM_v1-data
+  version: 1.0.0
+  root: data/historical
+  schema_root: data/schema
+parameters:
+  model_registry: parameters/model_parameters.csv
+  uncertainty_registry: parameters/historical_uncertainty.csv
+output:
+  root: outputs/historical
+  format: csv
+  overwrite: false
+logging:
+  level: INFO
+  structured: true

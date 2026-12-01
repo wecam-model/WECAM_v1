@@ -1,0 +1,14 @@
+parameter_name,value,unit
+water_density_kg_m3,1000.0,kg/m3
+boiler_water_loss_fraction,0.015,1
+once_through_cooling_intensity,0.06,kWh/m3
+kitchen_factor,0.5,1
+plant_treatment_fraction,0.6771,1
+sludge_mass_kg_per_m3,0.171,kg dry sludge/m3
+sludge_bod_equivalent_factor,0.25,kg BOD/kg dry sludge
+protein_nitrogen_fraction,0.16,1
+non_consumption_factor,1.1,1
+household_nitrogen_factor,1.08,1
+industrial_commercial_nitrogen_factor,1.25,1
+gwp_ch4,28.0,kg CO2e/kg CH4
+gwp_n2o,265.0,kg CO2e/kg N2O

@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use WECAM, please cite this software and the associated article."
+type: software
+title: "WECAM: Water-Energy-Carbon Analysis Model"
+version: 1.0.0
+license: Apache-2.0
+authors:
+  - family-names: Yang
+    given-names: Mengjie
+abstract: "A portable, configuration-driven model for provincial water-energy-carbon accounting and uncertainty analysis."
+keywords:
+  - water-energy-carbon nexus
+  - water sector
+  - carbon accounting
+  - Monte Carlo uncertainty
+  - research software

@@ -1,0 +1,31 @@
+profile: future
+input_root: data/future
+output_root: outputs/future
+cooling_scope: three_industries
+sewage_hydraulic_energy_fraction: 1.0
+effluent_yield: 1.0
+water_policies:
+  anchor_year: 2023
+  end_year: 2060
+  recycled_fraction_2023: 0.2786
+  recycled_fraction_2060:
+    REF: 0.2786
+    WS: 0.8
+  leakage_2060:
+    REF: 0.127
+    WS: 0.05
+technical_parameters:
+  return_increment_H: 0.2
+  effective_cooling_share: 0.5
+  return_fraction_H: null
+  blowdown_fraction_P: 0.06
+  loss_fraction_P: 0.015
+  return_temperature: 80.0
+  makeup_temperature: 25.0
+  efficiency: 0.76345
+  pressure_MPa: 0.3
+  pump_efficiency: 0.7
+  cooling_aux_kwh_saved_m3: 0.1
+  cycles_ref: 3.0
+  cycles_ws: 6.0
+ws_accounting: baseline_minus_mitigation

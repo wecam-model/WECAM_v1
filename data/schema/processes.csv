@@ -1,0 +1,53 @@
+process_id,stage,sector,process_name_en,energy_boundary,zero_energy_process
+WA_1_1,WA,surface_water,Water storage,ELC,False
+WA_1_2,WA,surface_water,Gravity-fed surface water,NONE,True
+WA_1_3,WA,surface_water,Water lifting,ELC,False
+WA_2,WA,groundwater,Groundwater extraction,ELC/OIL,False
+WA_3,WA,transfer,Water transfer,ELC,False
+WTD_1,WTD,treatment_distribution,Water treatment,ELC,False
+WTD_2,WTD,treatment_distribution,Recycled water,ELC,False
+WTD_3,WTD,treatment_distribution,Desalination,ELC/COA,False
+WTD_4,WTD,treatment_distribution,Rainwater utilization,ELC,False
+WTD_5,WTD,treatment_distribution,Water distribution,ELC,False
+WU_1_1,WU,agriculture,Sprinkler,ELC,False
+WU_1_2,WU,agriculture,Micro-irrigation,ELC,False
+WU_1_3,WU,agriculture,Low-pressure pipe irrigation,ELC,False
+WU_1_4,WU,agriculture,Other irrigation,ELC,True
+WU_1_5,WU,agriculture,Traditional irrigation,ELC,True
+WU_2_1,WU,industrial,Food,MIXED,False
+WU_2_2,WU,industrial,Beverage and Tobacco Products,MIXED,False
+WU_2_3,WU,industrial,Textile Mills,MIXED,False
+WU_2_4,WU,industrial,Textile Product Mills,MIXED,False
+WU_2_5,WU,industrial,Wood Products and Furniture,MIXED,False
+WU_2_6,WU,industrial,"Paper, Printing and Sports",MIXED,False
+WU_2_7,WU,industrial,Petroleum and Coal Products,MIXED,False
+WU_2_8,WU,industrial,Chemicals,MIXED,False
+WU_2_9,WU,industrial,Plastics and Rubber Products,MIXED,False
+WU_2_10,WU,industrial,Nonmetallic Mineral Products,MIXED,False
+WU_2_11,WU,industrial,Primary Metals,MIXED,False
+WU_2_12,WU,industrial,Fabricated Metal Products,MIXED,False
+WU_2_13,WU,industrial,Machinery,MIXED,False
+WU_2_14,WU,industrial,Computer and Electronic Products,MIXED,False
+WU_2_15,WU,industrial,Electrical Equipment,MIXED,False
+WU_2_16,WU,industrial,Transportation Equipment,MIXED,False
+WU_2_17,WU,industrial,Miscellaneous,MIXED,False
+WU_2_18,WU,industrial,Power Generation,MIXED,False
+WU_3_1,WU,residential,Shower,MIXED,False
+WU_3_2,WU,residential,Clothes washer,MIXED,False
+WU_3_3,WU,residential,Dishwasher,MIXED,False
+WU_3_4,WU,residential,Cooking,MIXED,False
+WU_3_5,WU,residential,Drinking,MIXED,False
+WU_3_6,WU,residential,Faucet,MIXED,False
+WU_3_7,WU,residential,Bath,MIXED,False
+WU_3_8,WU,residential,Toilet,MIXED,True
+WU_3_9,WU,residential,Leaks/other,MIXED,False
+WU_4_1,WU,commercial_public_service,Schools,MIXED,False
+WU_4_2,WU,commercial_public_service,Hotels,MIXED,False
+WU_4_3,WU,commercial_public_service,Restaurants,MIXED,False
+WU_4_4,WU,commercial_public_service,Hospitals,MIXED,False
+WU_4_5,WU,commercial_public_service,Offices,MIXED,False
+WU_4_6,WU,commercial_public_service,Research institutions,MIXED,False
+WU_4_7,WU,commercial_public_service,Government agencies,MIXED,False
+WU_4_8,WU,commercial_public_service,Other service,MIXED,False
+WCT_1,WCT,wastewater,Wastewater collection,ELC,False
+WCT_2,WCT,wastewater,Wastewater treatment,ELC,False

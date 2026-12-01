@@ -1,0 +1,12 @@
+run:
+  mode: monte_carlo
+  scenario: historical_uncertainty
+  run_id: auto
+monte_carlo:
+  iterations: 10000
+  seed: 42
+  chunk_size: 250
+parameters:
+  uncertainty_registry: parameters/historical_uncertainty.csv
+output:
+  root: outputs/historical_mc

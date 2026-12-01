@@ -1,0 +1,7 @@
+{
+  "boiler_efficiency": {
+    "minimum": 0.4,
+    "maximum": 1.0,
+    "unit": "1"
+  }
+}

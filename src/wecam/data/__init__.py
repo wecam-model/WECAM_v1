@@ -1,0 +1,2 @@
+"""Typed normalized-data access."""
+

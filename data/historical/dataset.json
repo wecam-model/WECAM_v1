@@ -1,0 +1,16 @@
+{
+  "dataset_id": "WECAM_v1-data",
+  "version": "1.0.0",
+  "scope": {
+    "regions": 31,
+    "start_year": 2002,
+    "end_year": 2023,
+    "processes": 52,
+    "stages": [
+      "WA",
+      "WTD",
+      "WU",
+      "WCT"
+    ]
+  }
+}

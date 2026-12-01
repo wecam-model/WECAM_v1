@@ -1,0 +1,32 @@
+province,province_code,region,included
+Beijing,BJ,Beijing-Tianjin,True
+Tianjin,TJ,Beijing-Tianjin,True
+Hebei,HE,North,True
+Shanxi,SX,Central,True
+InnerMongolia,NM,Northwest,True
+Liaoning,LN,North East,True
+Jilin,JL,North East,True
+Heilongjiang,HL,North East,True
+Shanghai,SH,East Coast,True
+Jiangsu,JS,East Coast,True
+Zhejiang,ZJ,East Coast,True
+Anhui,AH,Central,True
+Fujian,FJ,South Coast,True
+Jiangxi,JX,Central,True
+Shandong,SD,North,True
+Henan,HA,Central,True
+Hubei,HB,Central,True
+Hunan,HN,Central,True
+Guangdong,GD,South Coast,True
+Guangxi,GX,Southwest,True
+Hainan,HI,South Coast,True
+Chongqing,CQ,Southwest,True
+Sichuan,SC,Southwest,True
+Guizhou,GZ,Southwest,True
+Yunnan,YN,Southwest,True
+Tibet,XZ,Southwest,True
+Shaanxi,SN,Northwest,True
+Gansu,GS,Northwest,True
+Qinghai,QH,Northwest,True
+Ningxia,NX,Northwest,True
+Xinjiang,XJ,Northwest,True

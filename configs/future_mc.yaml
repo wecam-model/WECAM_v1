@@ -1,0 +1,13 @@
+profile: future_mc
+deterministic_config: configs/future.yaml
+deterministic_output: outputs/future
+output_root: outputs/future_mc
+uncertainty_registry: parameters/future_uncertainty.csv
+iterations: 10000
+seed: 42
+chunk_size: 64
+interval_quantiles:
+- 0.025
+- 0.5
+- 0.975
+fixed_policy_endpoints: true
